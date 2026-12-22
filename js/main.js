@@ -1180,12 +1180,6 @@ saveProfileButton.addEventListener("click", () => {
     const name = profileName.value.trim();
     const email = profileEmail.value.trim();
 
-    if (!name) {
-        profileMessage.textContent =
-            "Please enter your name.";
-        return;
-    }
-
     localStorage.setItem(
         "todoProfile",
         JSON.stringify({
@@ -1199,6 +1193,8 @@ saveProfileButton.addEventListener("click", () => {
     profileMessage.textContent =
         "Profile saved successfully!";
 });
+
+
 
 // ==============================
 // START APP
