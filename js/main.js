@@ -902,7 +902,7 @@ function updateDashboardTitle(name) {
     }
 
     if (profileDisplayName) {
-        profileDisplayName.textContent = "My Profile";
+        profileDisplayName.textContent = name || "My Profile";
     }
 }
 
